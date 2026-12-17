@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>會員中心｜勾麵捏ごめんね</title>
+<meta name="claude:search" content="勾麵捏是一個捏捏（squishy）販售網站的期末專題作品，商品是麵包和甜點造型的捏捏。每個商品圖都能用滑鼠或手指按壓，會凹陷、回彈、脆皮碎裂或像黏土一樣被壓扁。網站有商品列表、新品上市、最新消息、會員登入、加入會員送扭蛋的扭蛋機和購物車，風格是薄荷綠格紋配水藍色泡泡字。">
+<meta name="description" content="勾麵捏ごめんね：可以先在網站上捏捏看的捏捏專賣店。">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=1254">
+<script>try{if(!sessionStorage.getItem("gm-visited"))document.documentElement.classList.add("noload");sessionStorage.setItem("gm-visited","1")}catch(e){}</script>
+</head>
+<body>
+<div class="loader" aria-hidden="true"><div class="ld-row"><svg class="ld-star" viewBox="0 0 100 96"><path d="M50 6c4 0 7 3 9 8l8 17 19 3c5 1 8 3 9 7s-1 7-5 10L76 65l3 19c1 5-1 8-4 10-4 2-7 1-11-1L50 84 36 93c-4 2-7 3-11 1-3-2-5-5-4-10l3-19-14-14c-4-3-6-6-5-10s4-6 9-7l19-3 8-17c2-5 5-8 9-8z" fill="#ffd866" stroke="#2f2f36" stroke-width="7" stroke-linejoin="round"/><path d="M33 36c3-5 7-8 12-9" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".9"/></svg><svg class="ld-star" viewBox="0 0 100 96"><path d="M50 6c4 0 7 3 9 8l8 17 19 3c5 1 8 3 9 7s-1 7-5 10L76 65l3 19c1 5-1 8-4 10-4 2-7 1-11-1L50 84 36 93c-4 2-7 3-11 1-3-2-5-5-4-10l3-19-14-14c-4-3-6-6-5-10s4-6 9-7l19-3 8-17c2-5 5-8 9-8z" fill="#ffd866" stroke="#2f2f36" stroke-width="7" stroke-linejoin="round"/><path d="M33 36c3-5 7-8 12-9" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".9"/></svg><svg class="ld-star" viewBox="0 0 100 96"><path d="M50 6c4 0 7 3 9 8l8 17 19 3c5 1 8 3 9 7s-1 7-5 10L76 65l3 19c1 5-1 8-4 10-4 2-7 1-11-1L50 84 36 93c-4 2-7 3-11 1-3-2-5-5-4-10l3-19-14-14c-4-3-6-6-5-10s4-6 9-7l19-3 8-17c2-5 5-8 9-8z" fill="#ffd866" stroke="#2f2f36" stroke-width="7" stroke-linejoin="round"/><path d="M33 36c3-5 7-8 12-9" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".9"/></svg></div></div>
+<main class="member-page">
+  <span class="star s-mint side-star" style="left:2%;top:300px;width:90px" aria-hidden="true"></span><span class="star s-mint side-star" style="left:9%;top:520px;width:46px;transform:rotate(-18deg)" aria-hidden="true"></span><span class="star s-mint side-star" style="left:4%;top:760px;width:64px;transform:rotate(24deg)" aria-hidden="true"></span>
+  <span class="star s-mint side-star" style="right:3%;top:220px;width:56px;transform:rotate(-8deg)" aria-hidden="true"></span><span class="star s-mint side-star" style="right:8%;top:460px;width:84px;transform:rotate(16deg)" aria-hidden="true"></span><span class="star s-mint side-star" style="right:2%;top:700px;width:44px" aria-hidden="true"></span>
+  <h1 class="page-title img-title big-logo"><img src="img/ui/logo-full.webp" alt="勾麵捏 會員中心"></h1>
+  <div class="dot-frame member-frame" id="loginCard">
+    <span class="star s-mint" style="right:-34px;top:-40px;width:84px" aria-hidden="true"></span><span class="star s-white" style="right:-46px;top:40px" aria-hidden="true"></span>
+    <h2 class="bubble-title" id="fTitle">會員登入</h2>
+    <form id="form" novalidate>
+      <div class="field"><label for="user">帳號</label><input id="user" autocomplete="username" required></div>
+      <div class="field" id="mailField" hidden><label for="mail">Email</label><input id="mail" type="email" autocomplete="email"></div>
+      <div class="field"><label for="pass">密碼</label><input id="pass" type="password" autocomplete="current-password" required></div>
+      <p class="err" id="err"></p>
+      <div class="pill-row"><button type="button" class="pill" id="regBtn">註冊</button><button type="submit" class="pill" id="loginBtn">登入</button></div>
+    </form>
+    <div class="or">以其他方式登入</div>
+    <div class="alt-login">
+      <button type="button" class="pill" data-alt="Google">Google 登入</button>
+      <button type="button" class="pill" data-alt="LINE">LINE 登入</button>
+    </div>
+    <!-- 測試用：正式交件前刪掉 -->
+    <p class="center" style="margin:14px 0 0"><button type="button" class="test-btn" id="testLogin">（測試用）不填資料直接登入</button></p>
+  </div>
+  <div class="dot-frame member-frame center" id="memberCard" hidden>
+    <img src="img/catbun.webp" alt="" style="width:120px;margin:0 auto 8px">
+    <h2 id="hello"></h2>
+    <p class="muted">你總共捏了 <b id="mCount">0</b> 下，購物車裡有 <b id="mCart">0</b> 件商品，還有 <b id="mGacha">0</b> 次扭蛋。</p>
+    <div class="pill-row mc-row"><a class="pill" href="cart.html">看購物車</a><button type="button" class="pill" id="logout">登出</button></div>
+    <a class="member-gacha" href="gift.html">
+      <span class="mg-title">會員扭蛋</span>
+      <span class="mg-sub">累積消費每滿 NT$ 500 送一抽</span>
+      <span class="spend-top"><span>累積消費</span><span><b id="mSpent">0</b> / 500</span></span>
+      <span class="spend-bar"><i id="mFill"></i></span>
+      <span class="pill mg-go">去轉扭蛋（<span id="mGacha2">0</span> 次）</span>
+    </a>
+  </div>
+  <p class="center" style="margin-top:56px"><a class="contact-btn" href="about.html#contact">聯絡我們</a></p>
+</main>
+<script src="js/data.js?v=1254"></script>
+<script src="js/squish.js?v=1254"></script>
+<script src="js/common.js?v=1254"></script>
+<script>
+let reg=false;
+const getUser=()=>{try{return LS.get('gomenne-user')}catch(e){return null}};
+function show(){const u=getUser();loginCard.hidden=!!u;memberCard.hidden=!u;if(u){hello.textContent=`歡迎回來，${u}！`;mCount.textContent=+LS.get('gomenne-squish')||0;mCart.textContent=Cart.count();mGacha.textContent=mGacha2.textContent=Gacha.get();mSpent.textContent=Gacha.spent();mFill.style.width=(Gacha.spent()/GACHA_MIN*100)+'%'}}
+function setReg(on){reg=on;fTitle.textContent=on?'會員註冊':'會員登入';mailField.hidden=!on;regBtn.textContent=on?'回到登入':'註冊';loginBtn.textContent=on?'完成註冊':'登入';err.textContent=''}
+regBtn.onclick=()=>setReg(!reg);
+function welcome(name,isReg){LS.set('gomenne-user',name);if(isReg&&!LS.get('gomenne-joined')){LS.set('gomenne-joined','1');Gacha.add(1);toast('註冊成功！送你扭蛋一抽','gift.html','去轉扭蛋')}else toast(isReg?'註冊成功！':'登入成功！');show()}
+form.onsubmit=e=>{e.preventDefault();
+  if(!user.value.trim()||!pass.value){err.textContent='帳號和密碼都要填喔';return}
+  if(reg&&(!mail.value||!mail.checkValidity())){err.textContent='請填正確的 Email';return}
+  if(pass.value.length<6){err.textContent='密碼至少 6 個字';return}
+  const r=reg;welcome(user.value.trim(),r);form.reset();setReg(false)};
+document.querySelectorAll('[data-alt]').forEach(b=>b.onclick=()=>{LS.set('gomenne-user',b.dataset.alt+' 會員');toast('已用 '+b.dataset.alt+' 登入（示範）');show()});
+/* 測試用：正式交件前刪掉 */
+testLogin.onclick=()=>welcome('測試會員',true);
+logout.onclick=()=>{LS.del('gomenne-user');show()};
+if(location.hash==='#register')setReg(true);
+show();
+</script>
+</body>
+</html>

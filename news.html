@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>最新消息｜勾麵捏ごめんね</title>
+<meta name="claude:search" content="勾麵捏是一個捏捏（squishy）販售網站的期末專題作品，商品是麵包和甜點造型的捏捏。每個商品圖都能用滑鼠或手指按壓，會凹陷、回彈、脆皮碎裂或像黏土一樣被壓扁。網站有商品列表、新品上市、最新消息、會員登入、加入會員送扭蛋的扭蛋機和購物車，風格是薄荷綠格紋配水藍色泡泡字。">
+<meta name="description" content="勾麵捏ごめんね：可以先在網站上捏捏看的捏捏專賣店。">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=1254">
+<script>try{if(!sessionStorage.getItem("gm-visited"))document.documentElement.classList.add("noload");sessionStorage.setItem("gm-visited","1")}catch(e){}</script>
+</head>
+<body>
+<div class="loader" aria-hidden="true"><div class="ld-row"><svg class="ld-star" viewBox="0 0 100 96"><path d="M50 6c4 0 7 3 9 8l8 17 19 3c5 1 8 3 9 7s-1 7-5 10L76 65l3 19c1 5-1 8-4 10-4 2-7 1-11-1L50 84 36 93c-4 2-7 3-11 1-3-2-5-5-4-10l3-19-14-14c-4-3-6-6-5-10s4-6 9-7l19-3 8-17c2-5 5-8 9-8z" fill="#ffd866" stroke="#2f2f36" stroke-width="7" stroke-linejoin="round"/><path d="M33 36c3-5 7-8 12-9" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".9"/></svg><svg class="ld-star" viewBox="0 0 100 96"><path d="M50 6c4 0 7 3 9 8l8 17 19 3c5 1 8 3 9 7s-1 7-5 10L76 65l3 19c1 5-1 8-4 10-4 2-7 1-11-1L50 84 36 93c-4 2-7 3-11 1-3-2-5-5-4-10l3-19-14-14c-4-3-6-6-5-10s4-6 9-7l19-3 8-17c2-5 5-8 9-8z" fill="#ffd866" stroke="#2f2f36" stroke-width="7" stroke-linejoin="round"/><path d="M33 36c3-5 7-8 12-9" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".9"/></svg><svg class="ld-star" viewBox="0 0 100 96"><path d="M50 6c4 0 7 3 9 8l8 17 19 3c5 1 8 3 9 7s-1 7-5 10L76 65l3 19c1 5-1 8-4 10-4 2-7 1-11-1L50 84 36 93c-4 2-7 3-11 1-3-2-5-5-4-10l3-19-14-14c-4-3-6-6-5-10s4-6 9-7l19-3 8-17c2-5 5-8 9-8z" fill="#ffd866" stroke="#2f2f36" stroke-width="7" stroke-linejoin="round"/><path d="M33 36c3-5 7-8 12-9" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".9"/></svg></div></div>
+<main class="wide">
+  <h1 class="page-title img-title"><img src="img/ui/t_news.webp" alt="最新消息" width="692" height="168"></h1>
+  <div id="list"></div>
+</main>
+<script src="js/data.js?v=1254"></script>
+<script src="js/squish.js?v=1254"></script>
+<script src="js/common.js?v=1254"></script>
+<script>
+list.innerHTML=NEWS.map((n,i)=>`<article class="news-item" id="n${n.id}"><div class="band news-band" style="--nb:${n.bg}"><span class="blob ${i%2?'blob-r':'blob-l'}" aria-hidden="true"></span><img class="poster" src="${n.poster}" alt="${esc(n.title)}活動海報" width="1800" height="760" loading="lazy" style="--rot:${i%2?1.2:-1.2}deg"></div><div class="news-text"><time>${n.date}</time><h2>${esc(n.title)}</h2><p>${esc(n.body)}</p></div></article>`).join('');
+</script>
+</body>
+</html>
